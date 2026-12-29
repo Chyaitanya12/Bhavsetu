@@ -37,6 +37,9 @@
     }
   },
   "market": {
+    "all": "All markets",
+    "auction": "Wholesale auction",
+    "noAuction": "No wholesale auction",
     "select": "Select market",
     "search": "Search by market or taluka",
     "tiers": {
@@ -52,9 +55,23 @@
     "noRates": "No rates available for {{market}}."
   },
   "rates": {
+    "title": "Vegetable rates",
+    "tracked": "Vegetables tracked",
+    "pairs": "Comparable pairs",
+    "latest": "Latest rate date",
+    "markupLabel": "Markup",
+    "spread": "Spread",
+    "perQuintal": "₹{{price}}/quintal",
+    "noQuote": "No rate recorded",
+    "noResults": "No vegetables match your search.",
+    "empty": "No rates are available for this date yet.",
+    "differentMarkets": "Different markets",
+    "gap": "{{days}}-day gap",
+    "noPair": "No matching pair",
+    "zeroWholesale": "Zero wholesale rate",
     "wholesale": "Wholesale rate",
     "retail": "Retail rate",
-    "search": "Search by vegetable name or alias",
+    "search": "Search by name or alias",
     "vegetableCount": "Vegetables with rates: {{count}}",
     "comparableCount": "Comparable pairs: {{count}}",
     "averageMarkup": "Average markup",
@@ -73,7 +90,7 @@
   "badges": {
     "reference": "Reference data",
     "synthetic_demo": "Demo data",
-    "unverified": "Not verified",
+    "unverified": "Unverified",
     "stale": "Older than two days",
     "dateMismatch": "Different dates"
   },
